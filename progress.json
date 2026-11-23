@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T14:03:12.287Z",
+  "generated_at": "2026-11-23T11:47:51.278Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -630,6 +630,17 @@
       "path": "math/0187-adjacency-degree-and-the-normalized-adjacency-matrix",
       "first_solved_at": "2026-11-20T14:03:10.654Z",
       "last_pushed_at": "2026-11-20T14:03:10.654Z"
+    },
+    "math:46": {
+      "kind": "math",
+      "id": "46",
+      "title": "The Four Fundamental Subspaces",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/46",
+      "path": "math/0046-the-four-fundamental-subspaces",
+      "first_solved_at": "2026-11-23T11:47:50.475Z",
+      "last_pushed_at": "2026-11-23T11:47:50.475Z"
     }
   }
 }
