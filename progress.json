@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:52:07.232Z",
+  "generated_at": "2026-12-10T16:12:35.022Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -378,7 +378,7 @@
       "url": "https://www.deep-ml.com/math-problems/12",
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-10-28T21:14:02.990Z",
-      "last_pushed_at": "2026-10-28T21:14:02.990Z"
+      "last_pushed_at": "2026-12-10T16:12:33.717Z"
     },
     "math:13": {
       "kind": "math",
