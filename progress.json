@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:12:35.022Z",
+  "generated_at": "2026-12-11T11:39:34.454Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -640,7 +640,7 @@
       "url": "https://www.deep-ml.com/math-problems/46",
       "path": "math/0046-the-four-fundamental-subspaces",
       "first_solved_at": "2026-11-23T11:47:50.475Z",
-      "last_pushed_at": "2026-11-23T11:47:50.475Z"
+      "last_pushed_at": "2026-12-11T11:39:33.666Z"
     },
     "intuition:match-score": {
       "kind": "intuition",
